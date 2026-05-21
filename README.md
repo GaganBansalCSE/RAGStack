@@ -39,7 +39,7 @@ Frontend (`frontend/.env`):
 ### 1) Backend
 
 ```bash
-cd /home/runner/work/RAGStack/RAGStack/backend
+cd backend
 cp .env.example .env
 npm install
 npm run dev
@@ -48,7 +48,7 @@ npm run dev
 ### 2) Frontend
 
 ```bash
-cd /home/runner/work/RAGStack/RAGStack/frontend
+cd frontend
 cp .env.example .env
 npm install
 npm run dev
