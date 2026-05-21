@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MCP Tool Request",
+  "type": "object",
+  "required": ["tool", "input"],
+  "properties": {
+    "id": { "type": ["string", "number", "null"] },
+    "tool": { "type": "string" },
+    "input": { "type": "object" }
+  },
+  "additionalProperties": false
+}
