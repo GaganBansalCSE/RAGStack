@@ -1,13 +1,16 @@
-import { ChatOpenAI, OpenAIEmbeddings } from "@langchain/openai";
+import { ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings } from "@langchain/google-genai";
 import { env } from "./env.js";
 
-export const embeddingClient = new OpenAIEmbeddings({
-  apiKey: env.openAIApiKey,
-  model: "text-embedding-3-small"
+const apiKey = process.env.GEMINI_API_KEY;
+console.log("Key present?", !!apiKey);
+
+export const embeddingClient = new GoogleGenerativeAIEmbeddings({
+  apiKey: env.geminiApiKey,
+  model: "embedding-001"
 });
 
-export const chatModel = new ChatOpenAI({
-  apiKey: env.openAIApiKey,
-  model: env.openAIModel,
+export const chatModel = new ChatGoogleGenerativeAI({
+  apiKey: env.geminiApiKey,
+  model: env.geminiModel,
   temperature: 0.2
 });
